@@ -1,0 +1,17 @@
+{
+  "name": "playlist-claude-plugin",
+  "owner": {
+    "name": "Playlist",
+    "email": "playlist@domm.cz"
+  },
+  "metadata": {
+    "description": "Playlist plugin for Claude"
+  },
+  "plugins": [
+    {
+      "name": "playlist",
+      "source": "./",
+      "description": "Manage your personal and shared Playlist tasks in Claude."
+    }
+  ]
+}

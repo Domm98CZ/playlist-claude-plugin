@@ -1,0 +1,22 @@
+{
+  "name": "playlist",
+  "version": "0.3.0",
+  "license": "MIT",
+  "repository": "https://github.com/Domm98CZ/playlist-claude-plugin",
+  "description": "Manage your personal and shared tasks in Claude with Playlist. Review upcoming and overdue tasks, search lists, create and update to-dos, set priorities, due dates, reminders and recurring tasks, add subtasks, and mark items complete. Changes sync with your Playlist account, and members of shared playlists can view and change shared tasks. Playlist is free and in invite-only beta: an existing account or invitation is required. For access, contact Playlist support.",
+  "author": {
+    "name": "Playlist",
+    "email": "playlist@domm.cz"
+  },
+  "homepage": "https://playlist.domm.cz/",
+  "privacyPolicyUrl": "https://playlist.domm.cz/privacy",
+  "termsOfServiceUrl": "https://playlist.domm.cz/terms",
+  "supportUrl": "https://playlist.domm.cz/support",
+  "keywords": [
+    "todo",
+    "tasks",
+    "reminders",
+    "planning",
+    "playlist"
+  ]
+}

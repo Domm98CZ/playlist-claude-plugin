@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "playlist": {
+      "type": "http",
+      "url": "https://playlist.domm.cz/mcp"
+    }
+  }
+}
